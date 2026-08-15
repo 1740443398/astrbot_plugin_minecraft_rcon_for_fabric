@@ -1,0 +1,54 @@
+{
+    "rcon_host": {
+        "description": "Minecraft 服务器 RCON 地址",
+        "type": "string",
+        "default": "127.0.0.1",
+        "hint": "MC 服务器的 IP 地址，默认为本机"
+    },
+    "rcon_port": {
+        "description": "Minecraft 服务器 RCON 端口",
+        "type": "int",
+        "default": 25575,
+        "hint": "RCON 端口，在 server.properties 中设置"
+    },
+    "rcon_password": {
+        "description": "RCON 密码",
+        "type": "string",
+        "default": "",
+        "hint": "在 server.properties 中设置的 rcon.password"
+    },
+    "server_name": {
+        "description": "MC 服务器显示名称",
+        "type": "string",
+        "default": "MC Server",
+        "hint": "消息转发时显示的服务器名称"
+    },
+    "log_path": {
+        "description": "MC 服务器日志文件路径（用于 MC->QQ 消息监听）",
+        "type": "string",
+        "default": "",
+        "hint": "例如: /path/to/server/logs/latest.log，留空禁用日志监听"
+    },
+    "bridge_enabled": {
+        "description": "是否启用消息桥接",
+        "type": "bool",
+        "default": true
+    },
+    "auto_forward": {
+        "description": "是否自动转发群消息到 MC",
+        "type": "bool",
+        "default": true
+    },
+    "bridge_group_id": {
+        "description": "消息互通绑定的群号（留空则在所有群生效）",
+        "type": "string",
+        "default": "",
+        "hint": "只在此群与 MC 互通消息，留空则所有群均可"
+    },
+    "bridge_whitelist": {
+        "description": "互通白名单（支持多个群/用户，逗号分隔）",
+        "type": "string",
+        "default": "",
+        "hint": "格式: group:群号,group:群号,user:QQ号。配置后仅白名单内的群/用户可互通。每个条目可用 /mc whitelist 命令单独控制启用/禁用"
+    }
+}

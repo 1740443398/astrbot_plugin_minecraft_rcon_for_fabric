@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Ruff
+.ruff_cache/
+
+# Editor
+.idea/
+.vscode/

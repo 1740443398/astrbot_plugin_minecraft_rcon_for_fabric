@@ -1,0 +1,2 @@
+# Minecraft RCON 插件 - 无额外依赖
+# 所有功能均使用 Python 标准库和 AstrBot 内置 API 实现
