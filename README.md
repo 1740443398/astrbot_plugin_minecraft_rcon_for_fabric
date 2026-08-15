@@ -1,6 +1,11 @@
-# Minecraft RCON 管理插件
+# astrbot_plugin_minecraft_rcon_for_fabric
 
 通过 RCON 协议远程管理 Minecraft Fabric 服务器，支持 OP 权限控制台命令执行、QQ 群与 MC 服务器双向消息互通、QQ 群员绑定游戏角色等功能。
+
+> [!NOTE]
+> 这是 [AstrBot](https://github.com/AstrBotDevs/AstrBot) 的插件。
+>
+> [AstrBot](https://github.com/AstrBotDevs/AstrBot) 是一个 agentic 助手，适用于个人和群聊场景。支持部署在 QQ、Telegram、飞书、钉钉、Slack、LINE、Discord、Matrix 等数十个主流即时通讯平台。
 
 ## 功能
 
@@ -159,3 +164,13 @@ MC 玩家发消息
 - 适用于所有支持 RCON 协议的 Minecraft 服务器（Fabric、Forge、Spigot、Paper 等）
 - 支持 AstrBot v4.9.2 及以上版本
 - 支持 aiocqhttp、QQ Official、QQ Official Webhook 平台
+
+## Supports
+
+- [AstrBot Repo](https://github.com/AstrBotDevs/AstrBot)
+- [AstrBot 插件开发文档（中文）](https://docs.astrbot.app/dev/star/plugin-new.html)
+- [AstrBot Plugin Development Docs (English)](https://docs.astrbot.app/en/dev/star/plugin-new.html)
+
+## 许可证
+
+AGPL-3.0

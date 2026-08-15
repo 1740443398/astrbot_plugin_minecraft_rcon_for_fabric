@@ -4,7 +4,7 @@ author: 蕭遞
 short_desc: 通过 RCON 管理 Minecraft Fabric 服务器，支持 OP 命令执行、QQ-MC 消息互通、角色绑定
 desc: 通过 RCON 协议连接 Minecraft Fabric 服务器，实现 OP 权限控制台命令执行、QQ 群与 MC 服务器双向消息互通、QQ 群员绑定游戏角色等功能。所有配置可通过 QQ 群指令管理。
 version: v1.3.0
-repo: 
+repo: https://github.com/1740443398/astrbot_plugin_minecraft_rcon_for_fabric 
 requirements:
   - astrbot>=v4.9.2
 support_platforms:
